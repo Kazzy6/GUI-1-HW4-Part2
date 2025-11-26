@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dynamic Multiplication Table - Part 2</title>
+    <!-- jQuery UI CSS -->
+    <link rel="stylesheet" href="https://code.jquery.com/ui/1.12.1/themes/smoothness/jquery-ui.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <div class="container">
+        <h1>Dynamic Multiplication Table</h1>
+
+        <!-- Tabs Container -->
+        <div id="tabs">
+            <ul>
+                <li><a href="#input-tab">Input Parameters</a></li>
+                <li id="tab-management"><a href="#manage-tabs">Manage Tabs</a></li>
+            </ul>
+
+            <!-- Input Tab -->
+            <div id="input-tab">
+                <div class="form-container">
+                    <h2>Enter Table Ranges</h2>
+                    <form id="rangeForm">
+                        <div class="form-group">
+                            <label for="minCol">Minimum Column Value</label>
+                            <div class="slider-container">
+                                <input type="number" id="minCol" name="minCol" value="1" min="-50" max="50">
+                                <div id="minColSlider" class="slider"></div>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="maxCol">Maximum Column Value</label>
+                            <div class="slider-container">
+                                <input type="number" id="maxCol" name="maxCol" value="10" min="-50" max="50">
+                                <div id="maxColSlider" class="slider"></div>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="minRow">Minimum Row Value</label>
+                            <div class="slider-container">
+                                <input type="number" id="minRow" name="minRow" value="1" min="-50" max="50">
+                                <div id="minRowSlider" class="slider"></div>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="maxRow">Maximum Row Value</label>
+                            <div class="slider-container">
+                                <input type="number" id="maxRow" name="maxRow" value="10" min="-50" max="50">
+                                <div id="maxRowSlider" class="slider"></div>
+                            </div>
+                        </div>
+
+                        <button type="submit">Generate Table</button>
+                    </form>
+                </div>
+            </div>
+
+            <!-- Manage Tabs Section -->
+            <div id="manage-tabs">
+                <div class="tab-management-container">
+                    <h2>Manage Generated Tables</h2>
+                    <div class="tab-controls">
+                        <button id="deleteAllTabs" class="delete-btn">Delete All Tables</button>
+                        <button id="deleteSelectedTabs" class="delete-btn">Delete Selected Tables</button>
+                    </div>
+                    <div id="tabList" class="tab-list">
+                        <!-- Dynamic list of tabs will appear here -->
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Tables will be generated in separate tabs -->
+    </div>
+
+    <!-- jQuery and jQuery UI Libraries -->
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="https://code.jquery.com/ui/1.12.1/jquery-ui.min.js"></script>
+    <!-- jQuery Validation Plugin -->
+    <script src="https://cdn.jsdelivr.net/jquery.validation/1.19.3/jquery.validate.min.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>

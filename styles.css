@@ -1,0 +1,309 @@
+/* General styling */
+* {
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    margin: 0;
+    padding: 20px;
+    background: linear-gradient(90deg, #000000 0%, #764ba2 100%);
+    color: #333;
+    min-height: 100vh;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    background-color: rgb(255, 255, 255);
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.2);
+}
+
+h1 {
+    text-align: center;
+    color: #2c3e50;
+    margin-bottom: 30px;
+    font-size: 2.5em;
+    text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.1);
+}
+
+/* jQuery UI tabs customization */
+.ui-tabs {
+    margin-bottom: 20px;
+}
+
+.ui-tabs .ui-tabs-nav {
+    background: linear-gradient(135deg, #000000, #8d00f8);
+    border: none;
+    border-radius: 6px 6px 0 0;
+}
+
+.ui-tabs .ui-tabs-nav li {
+    border: none;
+    background: transparent;
+    margin: 0;
+}
+
+.ui-tabs .ui-tabs-nav li a {
+    color: white;
+    padding: 10px 20px;
+}
+
+.ui-tabs .ui-tabs-nav li.ui-tabs-active {
+    background: rgba(255, 255, 255, 0.2);
+}
+
+.ui-tabs .ui-tabs-nav li.ui-tabs-active a {
+    color: white;
+    font-weight: bold;
+}
+
+.ui-tabs-panel {
+    padding: 20px;
+    border: 1px solid #ddd;
+    border-top: none;
+    border-radius: 0 0 6px 6px;
+}
+
+/* Form styling */
+.form-container {
+    background: linear-gradient(to bottom, #ffffff, #e5e5e5);
+    padding: 25px;
+    border-radius: 10px;
+    margin-bottom: 30px;
+    border: 1px solid #dee2e6;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+.form-container h2 {
+    color: #000000;
+    margin-top: 0;
+    margin-bottom: 20px;
+    text-align: center;
+    font-size: 1.5em;
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 600;
+}
+
+input[type="number"] {
+    width: 100%;
+    padding: 12px 15px;
+    border: 2px solid #000000;
+    border-radius: 6px;
+    font-size: 16px;
+    margin-bottom: 10px;
+}
+
+input[type="number"]:focus {
+    outline: none;
+    border-color: #b900fc;
+    box-shadow: 0 0 0 3px rgba(52, 152, 219, 0.2);
+}
+
+/* Slider container */
+.slider-container {
+    margin-top: 10px;
+}
+
+.slider {
+    margin: 10px 0;
+}
+
+/* jQuery UI slider customization */
+.ui-slider {
+    background: #e0e0e0;
+    border: none;
+    height: 8px;
+    border-radius: 4px;
+}
+
+.ui-slider .ui-slider-handle {
+    background: linear-gradient(235deg, #9900f8, #040a0e);
+    border: none;
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    top: -6px;
+}
+
+.ui-slider .ui-slider-range {
+    background: linear-gradient(90deg, #9900f8, #8d00f8);
+}
+
+button {
+    background: linear-gradient(235deg, #9900f8, #040a0e);
+    color: white;
+    border: none;
+    padding: 12px 30px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: 600;
+    width: 100%;
+    margin-top: 10px;
+}
+
+button:hover {
+    background: linear-gradient(135deg, #9900f8, #040a0e);
+    box-shadow: 0 4px 15px rgba(52, 152, 219, 0.3);
+}
+
+/* Error message styling */
+.error-message {
+    color: #e74c3c;
+    margin-top: 15px;
+    padding: 12px 15px;
+    background-color: #fadbd8;
+    border-radius: 6px;
+    display: none;
+    border-left: 4px solid #e74c3c;
+    font-weight: 500;
+}
+
+label.error {
+    color: #e74c3c;
+    display: block;
+    margin-top: 5px;
+    font-weight: normal;
+    font-size: 14px;
+}
+
+input.error {
+    border-color: #e74c3c;
+}
+
+/* Table container */
+.table-container {
+    overflow: auto;
+    max-height: 70vh;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    margin-top: 20px;
+    position: relative;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+/* Table styling */
+table {
+    border-collapse: collapse;
+    width: 100%;
+    min-width: 400px;
+    font-size: 14px;
+}
+
+th,
+td {
+    border: 1px solid #000000;
+    padding: 12px;
+    text-align: center;
+    transition: background-color 0.2s;
+}
+
+th {
+    background: linear-gradient(135deg, #000000, #8d00f8);
+    color: white;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    font-weight: 600;
+    text-shadow: 1px 1px 1px rgba(0, 0, 0, 0.2);
+}
+
+th:first-child {
+    left: 0;
+    z-index: 20;
+    background: linear-gradient(135deg, #8d00f8, #000000);
+}
+
+td:first-child {
+    background: linear-gradient(90deg, #e10795, #000000);
+    color: rgb(222, 5, 5);
+    position: sticky;
+    left: 0;
+    z-index: 5;
+    font-weight: 600;
+    text-shadow: 1px 1px 1px rgba(0, 0, 0, 0.2);
+}
+
+/* Alternating row colors */
+tr:nth-child(even) td:not(:first-child) {
+    background-color: #f9f8fa;
+}
+
+tr:nth-child(odd) td:not(:first-child) {
+    background-color: white;
+}
+
+/* Hover effects */
+tr:hover td:not(:first-child) {
+    background-color: #f7e3fd;
+}
+
+/* Tab management styles */
+.tab-management-container {
+    padding: 20px;
+}
+
+.tab-controls {
+    margin-bottom: 20px;
+    display: flex;
+    gap: 10px;
+}
+
+.delete-btn {
+    width: auto !important;
+    padding: 10px 20px !important;
+}
+
+.tab-list {
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    padding: 15px;
+    max-height: 300px;
+    overflow-y: auto;
+}
+
+.tab-item {
+    display: flex;
+    align-items: center;
+    padding: 10px;
+    border-bottom: 1px solid #eee;
+}
+
+.tab-item:last-child {
+    border-bottom: none;
+}
+
+.tab-item input[type="checkbox"] {
+    margin-right: 10px;
+}
+
+.tab-item label {
+    flex-grow: 1;
+    margin-bottom: 0;
+    cursor: pointer;
+}
+
+.close-tab {
+    background: #e74c3c;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    padding: 5px 10px;
+    cursor: pointer;
+    font-size: 12px;
+}
+
+.close-tab:hover {
+    background: #c0392b;
+}
